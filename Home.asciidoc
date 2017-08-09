@@ -1,0 +1,64 @@
+<link rel="stylesheet" href="themes/HomePage.min.css" />
+<link rel="stylesheet" href="themes/jquery.mobile.icons.min.css" />
+<link rel="stylesheet" href="http://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css" />
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+<script src="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+<html>
+<body>
+<style>
+body {
+background-color: sienna ;
+}
+h1 {
+font-size: 48;
+font-family: verdana;
+text-align: center;
+}
+a {
+  font-size: 20;
+  font-famiily: verdana;
+}
+</style>
+
+<h1>
+BBQ
+</h1>
+<br>
+
+<div class="ui-grid-b">
+    <div class="ui-block-a"><div class="ui-bar ui-bar-a" style="height:150px">Beef</div></div>
+    <div class="ui-block-b"><div class="ui-bar ui-bar-a" style="height:150px">Chicken</div></div>
+    <div class="ui-block-c"><div class="ui-bar ui-bar-a" style="height:150px">Pulled Pork</div></div>
+    <div class="ui-block-a"><div class="ui-bar ui-bar-a" style="height:150px">Salmon</div></div>
+    <div class="ui-block-b"><div class="ui-bar ui-bar-a" style="height:150px">Ribs</div></div>
+    <div class="ui-block-c"><div class="ui-bar ui-bar-a" style="height:150px">Beef Brisket</div></div>
+    <div class="ui-block-a"><div class="ui-bar ui-bar-a" style="height:150px">Shrimp</div></div>
+    <div class="ui-block-b"><div class="ui-bar ui-bar-a" style="height:150px">Pizza</div></div>
+    <div class="ui-block-c"><div class="ui-bar ui-bar-a" style="height:150px">Salad</div></div>
+</div><!-- /grid-c -->
+
+
+
+
+
+
+
+
+<p>
+  Below are other pages you may go to.
+</p>
+<hr>
+
+<a href="./FirstHomePage.html">Home Page</a><br>
+<a href="./Recipes.html">Recipes</a><br>
+<a href="./Spaghetti.html">Spaghetti My Way</a><br>
+<a href="./Taco.html">Taco Lover</a><br>
+<a href="./Dessert.html">Dessert</a><br>
+<a href="./FavoritePages.html">Favorite Pages</a><br>
+<a href="./OrderFoodHere.html">Order Food Here</a><br>
+<a href="./Experiences.html">Tell Us About Your Experiences</a></li>
+
+
+</body>
+</html>
